@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "version": "2026.12.11-3",
+  "androidAutoVersion": "18.1.664444",
+  "checkedOn": "2026-12-11",
+  "note": "Android Auto message ids used by CarScreenPro. \"verified\" lists the ids that were read from the Android Auto version above; the others are carried over.",
+  "verified": {},
+  "groups": {
+    "control": {
+      "VERSION_REQUEST": 1,
+      "VERSION_RESPONSE": 2,
+      "ENCAPSULATED_SSL": 3,
+      "AUTH_COMPLETE": 4,
+      "SERVICE_DISCOVERY_REQUEST": 5,
+      "SERVICE_DISCOVERY_RESPONSE": 6,
+      "CHANNEL_OPEN_REQUEST": 7,
+      "CHANNEL_OPEN_RESPONSE": 8,
+      "CHANNEL_CLOSE_NOTIFICATION": 9,
+      "PING_REQUEST": 11,
+      "PING_RESPONSE": 12,
+      "NAV_FOCUS_REQUEST": 13,
+      "NAV_FOCUS_NOTIFICATION": 14,
+      "BYEBYE_REQUEST": 15,
+      "BYEBYE_RESPONSE": 16,
+      "VOICE_SESSION_NOTIFICATION": 17,
+      "AUDIO_FOCUS_REQUEST": 18,
+      "AUDIO_FOCUS_NOTIFICATION": 19,
+      "CAR_CONNECTED_DEVICES_REQUEST": 20,
+      "CAR_CONNECTED_DEVICES_RESPONSE": 21,
+      "USER_SWITCH_REQUEST": 22,
+      "BATTERY_STATUS_NOTIFICATION": 23,
+      "CALL_AVAILABILITY_STATUS": 24,
+      "USER_SWITCH_RESPONSE": 25,
+      "SERVICE_DISCOVERY_UPDATE": 26,
+      "UNEXPECTED_MESSAGE": 255,
+      "INTERNAL_ERROR": 4095,
+      "HARD_SHUTDOWN": 57005,
+      "FRAMING_ERROR": 65535
+    },
+    "media": {
+      "DATA": 0,
+      "CODEC_CONFIG": 1,
+      "SETUP": 32768,
+      "START": 32769,
+      "STOP": 32770,
+      "CONFIG": 32771,
+      "ACK": 32772,
+      "MICROPHONE_REQUEST": 32773,
+      "MICROPHONE_RESPONSE": 32774,
+      "VIDEO_FOCUS_REQUEST": 32775,
+      "VIDEO_FOCUS_NOTIFICATION": 32776,
+      "UPDATE_UI_CONFIG_REQUEST": 32777,
+      "UPDATE_UI_CONFIG_REPLY": 32778,
+      "AUDIO_UNDERFLOW_NOTIFICATION": 32779,
+      "ACTION_TAKEN_NOTIFICATION": 32780,
+      "INTEGRATED_OVERLAY_PARAMETERS": 32781,
+      "INTEGRATED_OVERLAY_START": 32782,
+      "INTEGRATED_OVERLAY_STOP": 32783,
+      "INTEGRATED_OVERLAY_SESSION_UPDATE": 32784,
+      "UPDATE_HU_UI_CONFIG_REQUEST": 32785,
+      "UPDATE_HU_UI_CONFIG_RESPONSE": 32786,
+      "MEDIA_STATS": 32787,
+      "MEDIA_OPTIONS": 32788,
+      "CRITICAL_UI_NOTIFICATION": 32789
+    },
+    "sensor": {
+      "REQUEST": 32769,
+      "RESPONSE": 32770,
+      "BATCH": 32771,
+      "ERROR": 32772
+    },
+    "input": {
+      "INPUT_REPORT": 32769,
+      "KEY_BINDING_REQUEST": 32770,
+      "KEY_BINDING_RESPONSE": 32771,
+      "INPUT_FEEDBACK": 32772
+    },
+    "navigation": {
+      "START": 32769,
+      "STOP": 32770,
+      "STATUS": 32771,
+      "NEXT_TURN_DETAILS": 32772,
+      "NEXT_TURN_DISTANCE": 32773,
+      "STATE": 32774,
+      "CURRENT_POSITION": 32775,
+      "RAW_DATA_1": 32776,
+      "RAW_DATA_2": 32777
+    },
+    "playback": {
+      "STATUS": 32769,
+      "INPUT": 32770,
+      "METADATA": 32771
+    },
+    "phone": {
+      "STATUS": 32769,
+      "INPUT": 32770
+    },
+    "bluetooth": {
+      "PAIRING_REQUEST": 32769,
+      "PAIRING_RESPONSE": 32770,
+      "AUTH_DATA": 32771,
+      "AUTH_RESULT": 32772
+    },
+    "notification": {
+      "SUBSCRIBE": 32769,
+      "UNSUBSCRIBE": 32770,
+      "MESSAGE": 32771,
+      "ACK": 32772
+    },
+    "carControl": {
+      "SET_PROPERTY_REQUEST": 32769,
+      "SET_PROPERTY_RESPONSE": 32770,
+      "REGISTER_LISTENERS_REQUEST": 32771,
+      "REGISTER_LISTENERS_RESPONSE": 32772,
+      "PROPERTY_CHANGE_EVENT": 32773,
+      "ACTION_NOTIFICATION": 32774
+    },
+    "wifiProjection": {
+      "CREDENTIALS_REQUEST": 32769,
+      "CREDENTIALS_RESPONSE": 32770
+    },
+    "wifiBootstrap": {
+      "START_REQUEST": 1,
+      "INFO_REQUEST": 2,
+      "INFO_RESPONSE": 3,
+      "VERSION_REQUEST": 4,
+      "VERSION_RESPONSE": 5,
+      "CONNECT_STATUS": 6,
+      "START_RESPONSE": 7,
+      "PING_REQUEST": 8,
+      "PING_RESPONSE": 9,
+      "CONNECTION_REJECTION": 10,
+      "SETUP_INFO": 11
+    }
+  }
+}

@@ -1,0 +1,36 @@
+name: Watch for Android Auto updates
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TITLE: The message ids may be old
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - id: play
+        shell: bash # stops when the script fails, despite the pipe
+        run: python3 check_for_update.py | tee -a "$GITHUB_OUTPUT"
+      - name: Open or close the reminder
+        env:
+          OLD: ${{ steps.play.outputs.old }}
+          UPDATED: ${{ steps.play.outputs.updated }}
+          CHECKED: ${{ steps.play.outputs.checked }}
+          AA: ${{ steps.play.outputs.aa }}
+        run: |
+          issue=$(gh issue list --state open --label old-ids --json number --jq '.[0].number // empty')
+          if [ "$OLD" = true ] && [ -z "$issue" ]; then
+            gh label create old-ids --force --description "Android Auto is newer than the table"
+            gh issue create --title "$TITLE" --label old-ids --body "Google updated Android Auto on $UPDATED. The table was last checked on $CHECKED against $AA. It is checked again once the reference phone has the update."
+          elif [ "$OLD" = false ] && [ -n "$issue" ]; then
+            gh issue close "$issue" --comment "Checked on $CHECKED against Android Auto $AA."
+          fi
